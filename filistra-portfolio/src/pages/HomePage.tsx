@@ -121,7 +121,7 @@ export function HomePage() {
     const subject = encodeURIComponent(`Upit za snimanje — ${service || 'Foto Filistra'}`)
     const body = encodeURIComponent(`Ime i prezime: ${name}\nE-pošta: ${email}\nUsluga: ${service}\n\n${message}`)
     setFormStatus('Otvaramo vaš e-mail klijent sa pripremljenim upitom.')
-    window.location.href = `mailto:zdravo@fotofilistra.rs?subject=${subject}&body=${body}`
+    window.location.href = `mailto:curcictl@hotmail.com?subject=${subject}&body=${body}`
   }
 
   return (
@@ -175,7 +175,7 @@ export function HomePage() {
               Tiho posmatranje, oblikovano da traje.
             </h2>
             <p className="font-body text-body-md text-on-surface-variant">
-              Osnovan 2016. godine u Titelu od strane Jelene Marković, studio Foto Filistra spaja rad na srednjeformatnom
+              Osnovan 2016. godine u Titelu od strane Svetozara Ćurčića, studio Foto Filistra spaja rad na srednjeformatnom
               filmu i savremenu digitalnu preciznost. Bilo da beležimo intimnu proslavu kraj Tise ili oblikujemo tihu mrtvu
               prirodu za lokalne zanatlije, naš pristup ostaje nenametljiv i duboko ličan.
             </p>
@@ -260,7 +260,7 @@ export function HomePage() {
             <figure className="overflow-hidden border border-outline bg-surface-container">
               <img
                 src="/images/placeholders/portrait.svg"
-                alt="Portret fotografkinje Jelene Marković sa srednjeformatnim aparatom"
+                alt="Portret fotografa Svetozara Ćurčića sa srednjeformatnim aparatom"
                 className="aspect-[3/4] w-full object-cover"
               />
             </figure>
@@ -269,14 +269,14 @@ export function HomePage() {
           <div className="flex flex-col items-start gap-gutter-lg lg:col-span-6 lg:col-start-7">
             <p className="font-label text-label-sm uppercase text-on-surface-variant">Fotograf</p>
             <h2 className="font-headline text-[32px] leading-[38px] text-on-surface md:text-display-lg md:leading-[54px]">
-              Jelena Marković
+              Svetozar Ćurčić
             </h2>
             <p className="max-w-prose font-body text-body-lg text-on-surface-variant">
-              „Fotografišem da bih sačuvala tihu težinu trenutka — način na koji popodnevno svetlo klizi preko kamena, ili
+              „Fotografišem da bih sačuvao tihu težinu trenutka — način na koji popodnevno svetlo klizi preko kamena, ili
               neizgovorenu pauzu pred sam početak slavlja.“
             </p>
             <p className="max-w-prose font-body text-body-md text-on-surface-variant">
-              Tokom protekle decenije, Jelenini radovi objavljivani su u domaćim i evropskim magazinima, spajajući rad u
+              Tokom protekle decenije, Svetozarovi radovi objavljivani su u domaćim i evropskim magazinima, spajajući rad u
               matičnom studiju u Titelu sa angažmanima širom Vojvodine, Beograda i Mediterana.
             </p>
             <WithIconLink href="/o-nama">Pročitaj priču studija</WithIconLink>

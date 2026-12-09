@@ -24,7 +24,7 @@ export function AboutPage() {
             <figure className="overflow-hidden border border-outline bg-surface-container">
               <img
                 src="/images/placeholders/portrait.svg"
-                alt="Jelena Marković, osnivačica i glavna fotografkinja studija Foto Filistra"
+                alt="Svetozar Ćurčić, osnivač i glavni fotograf studija Foto Filistra"
                 className="aspect-[3/4] w-full object-cover"
               />
             </figure>
@@ -32,14 +32,14 @@ export function AboutPage() {
 
           <div className="flex flex-col gap-gutter-lg pt-gutter-md lg:col-span-6 lg:col-start-7">
             <p className="font-label text-label-sm uppercase text-on-surface-variant">
-              Osnivačica i glavna fotografkinja
+              Osnivač i glavni fotograf
             </p>
             <h1 className="font-headline text-[32px] leading-[38px] text-on-surface md:text-display-xl md:leading-[68px]">
-              Jelena Marković
+              Svetozar Ćurčić
             </h1>
             <p className="max-w-prose font-body text-body-lg text-on-surface">
-              Obrazovana u oblasti istorije umetnosti i analogne fotografije, Jelena je 2016. godine u Titelu osnovala
-              studio Foto Filistra kako bi savremenoj fotografiji donela sporiji, galerijski pristup.
+              Obrazovan u oblasti istorije umetnosti i analogne fotografije, Svetozar je 2016. godine u Titelu osnovao
+              studio Foto Filistra kako bi savremenoj fotografiji doneo sporiji, galerijski pristup.
             </p>
             <p className="max-w-prose font-body text-body-md text-on-surface-variant">
               Između mirnog ateljea pod Titelskim bregom i putovanja širom Srbije, Italije i centralne Evrope, svakom
@@ -47,7 +47,7 @@ export function AboutPage() {
               teksturi i ljudskom prisustvu.
             </p>
             <p className="max-w-prose font-body text-body-md text-on-surface-variant">
-              Njen rad oslanja se na srednjeformatni 120mm film i digitalnu preciznost, stvarajući tople tonove krečnjaka,
+              Njegov rad se oslanja na srednjeformatni 120mm film i digitalnu preciznost, stvarajući tople tonove krečnjaka,
               lana i prirodne kože koji dostojanstveno stare decenijama.
             </p>
           </div>

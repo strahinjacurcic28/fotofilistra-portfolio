@@ -26,22 +26,29 @@ export function SiteFooter() {
 
           <address className="flex flex-col gap-gutter-sm not-italic md:col-span-3">
             <p className="font-label text-label-sm uppercase text-on-surface-variant">Kontakt studija</p>
-            <a className="font-body text-body-sm text-on-surface" href="mailto:zdravo@fotofilistra.rs">
-              zdravo@fotofilistra.rs
+            <a className="font-body text-body-sm text-on-surface" href="mailto:curcictl@hotmail.com">
+              curcictl@hotmail.com
             </a>
-            <p className="font-body text-body-sm tabular-nums text-on-surface">+381 21 555 0148</p>
-            <p className="font-body text-body-sm text-on-surface-variant">Glavna 18, 21240 Titel, Srbija</p>
+            <a className="font-body text-body-sm tabular-nums text-on-surface" href="tel:+381638618622">
+              +381 63 8618622
+            </a>
+            <p className="font-body text-body-sm text-on-surface-variant">Glavna 36, 21240 Titel, Srbija</p>
           </address>
 
           <div className="flex flex-col gap-gutter-sm md:col-span-2">
             <p className="font-label text-label-sm uppercase text-on-surface-variant">Pratite nas</p>
-            {['Instagram', 'Behance', 'Dnevnik'].map((item) => (
+            {[
+              { label: 'Instagram', href: 'https://instagram.com/foto_filistra' },
+              { label: 'Facebook', href: 'https://www.facebook.com/FotoFilistra' },
+            ].map((social) => (
               <a
-                key={item}
-                href={`#${item.toLowerCase()}`}
+                key={social.label}
+                href={social.href}
+                target="_blank"
+                rel="noreferrer"
                 className="inline-flex items-center gap-gutter-xs font-body text-body-sm text-on-surface hover:text-on-surface-variant"
               >
-                {item}
+                {social.label}
                 <ArrowUpRight size={12} aria-hidden="true" />
               </a>
             ))}
