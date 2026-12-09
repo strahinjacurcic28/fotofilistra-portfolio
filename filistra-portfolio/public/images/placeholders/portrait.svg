@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#ebe5da"/>
+  <rect x="90" y="90" width="720" height="1020" fill="#d4caba"/>
+  <circle cx="450" cy="430" r="150" fill="#a99c87"/>
+  <path d="M210 1020c25-300 150-430 240-430s215 130 240 430" fill="#77705f"/>
+  <circle cx="450" cy="430" r="112" fill="#cbbfa9"/>
+  <path d="M338 430c12-175 212-175 224 0-55-70-169-70-224 0" fill="#8c806e"/>
+  <text x="450" y="1090" fill="#34332f" font-family="Georgia, serif" font-size="32" text-anchor="middle">Placeholder portreta</text>
+</svg>

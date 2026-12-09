@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+  <rect width="900" height="1200" fill="#ede8df"/>
+  <path d="M150 900V400c0-220 600-220 600 0v500" fill="#d4cbbd"/>
+  <rect x="150" y="400" width="600" height="500" fill="none" stroke="#8e826f" stroke-width="18"/>
+  <circle cx="375" cy="710" r="62" fill="#77705f"/>
+  <circle cx="525" cy="710" r="62" fill="#77705f"/>
+  <path d="M300 900c20-130 110-190 75-190M600 900c-20-130-110-190-75-190" fill="none" stroke="#77705f" stroke-width="32"/>
+  <text x="450" y="1040" fill="#34332f" font-family="Georgia, serif" font-size="32" text-anchor="middle">Placeholder venčanja</text>
+</svg>

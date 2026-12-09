@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #f8f6f1;
+  --color-surface-container: #eae5dc;
+  --color-accent: #c7b9a5;
+  --color-on-accent: #34332f;
+  --color-on-surface: #34332f;
+  --color-on-surface-variant: #635d55;
+  --color-primary: #34332f;
+  --color-on-primary: #f8f6f1;
+  --color-secondary: #eae5dc;
+  --color-on-secondary: #34332f;
+  --color-outline: #d8d1c6;
+  --color-scrim: #1d1b1a;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Manrope", system-ui, sans-serif;
+  --font-label: "Manrope", system-ui, sans-serif;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-gutter-2xl: 48px;
+  --spacing-section: 96px;
+  --spacing-page-margin: 48px;
+
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 1.6px;
+  --text-label-lg: 13px;
+  --text-label-lg--line-height: 18px;
+  --text-label-lg--letter-spacing: 1.2px;
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 20px;
+  --text-body-md: 15px;
+  --text-body-md--line-height: 24px;
+  --text-body-lg: 17px;
+  --text-body-lg--line-height: 28px;
+  --text-headline-sm: 22px;
+  --text-headline-sm--line-height: 28px;
+  --text-headline-md: 28px;
+  --text-headline-md--line-height: 34px;
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 42px;
+  --text-display-lg: 48px;
+  --text-display-lg--line-height: 54px;
+  --text-display-xl: 64px;
+  --text-display-xl--line-height: 68px;
+}
+
+:root {
+  font-family: "Manrope", system-ui, sans-serif;
+  color: #34332f;
+  background: #f8f6f1;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #f8f6f1;
+}
+
+button,
+a,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(199, 185, 165, 0.55);
+}

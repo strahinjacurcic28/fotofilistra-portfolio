@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#e9e3d8"/>
+  <rect x="100" y="100" width="1000" height="700" fill="#f6f3ec"/>
+  <rect x="160" y="160" width="880" height="580" fill="#d3cbbb"/>
+  <rect x="230" y="300" width="430" height="260" fill="#9b907d"/>
+  <circle cx="445" cy="430" r="85" fill="#686255"/>
+  <rect x="790" y="240" width="170" height="340" fill="#b3a791"/>
+  <text x="600" y="830" fill="#34332f" font-family="Georgia, serif" font-size="32" text-anchor="middle">Placeholder studija</text>
+</svg>

@@ -1,0 +1,465 @@
+<!DOCTYPE html><html lang="sr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — Foto Filistra, Titel</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-background': '#F8F6F1',
+        'secondary-background': '#EAE5DC',
+        'accent': '#C7B9A5',
+        'on-accent': '#34332F',
+        'primary-text': '#34332F',
+        'secondary-text': '#888477',
+        'border': '#D8D1C6',
+        'surface': '#F8F6F1',
+        'on-surface': '#34332F',
+        'surface-container': '#EAE5DC',
+        'on-surface-container': '#34332F',
+        'on-surface-variant': '#635D55',
+        'primary': '#34332F',
+        'on-primary': '#F8F6F1',
+        'secondary': '#EAE5DC',
+        'on-secondary': '#34332F',
+        'outline': '#D8D1C6',
+        'scrim': '#1D1B1A',
+      },
+      borderRadius: {
+        'none': '0px',
+        'DEFAULT': '2px',
+        'sm': '2px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'gutter-2xl': '48px',
+        'section': '96px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'image-hover': '500ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'image-hover': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'image-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent/40">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Minimal Navigation -->
+    <header class="sticky top-0 z-40 bg-surface border-b border-outline">
+      <div class="max-w-[1360px] mx-auto px-gutter-lg md:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="../homepage/Homepage.html" class="font-headline text-headline-sm tracking-wider uppercase text-on-surface whitespace-nowrap">
+          <span data-design-text-token="headline-sm">Foto Filistra</span>
+        </a>
+
+        <nav aria-label="Glavna navigacija" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="../homepage/Homepage.html" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1 border-b border-transparent">
+            <span data-design-text-token="label-lg">Početna</span>
+          </a>
+          <a href="../portfolio/Portfolio.html" aria-current="page" class="font-label text-label-lg uppercase text-on-surface border-b border-primary pb-1">
+            <span data-design-text-token="label-lg">Portfolio</span>
+          </a>
+          <a href="../about/About.html" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1 border-b border-transparent">
+            <span data-design-text-token="label-lg">O nama</span>
+          </a>
+          <a href="../homepage/Homepage.html#pricing" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1 border-b border-transparent">
+            <span data-design-text-token="label-lg">Cenovnik</span>
+          </a>
+          <a href="../homepage/Homepage.html#contact" class="font-label text-label-lg uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1 border-b border-transparent">
+            <span data-design-text-token="label-lg">Kontakt</span>
+          </a>
+        </nav>
+
+        <button id="mobile-menu-toggle" type="button" aria-label="Otvori navigacioni meni" aria-expanded="false" aria-controls="mobile-menu" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" class="md:hidden inline-flex items-center justify-center w-11 h-11 bg-transparent text-on-surface border border-outline rounded-none transition-colors duration-state-change hover:bg-surface-container">
+          <span class="material-symbols-outlined text-body-lg">menu</span>
+        </button>
+      </div>
+
+      <div id="mobile-menu" class="hidden md:hidden bg-surface border-t border-outline px-gutter-lg py-gutter-lg">
+        <nav aria-label="Mobilna navigacija" class="flex flex-col gap-gutter-md">
+          <a href="../homepage/Homepage.html" class="font-label text-label-lg uppercase text-on-surface-variant py-gutter-xs border-b border-outline">Početna</a>
+          <a href="../portfolio/Portfolio.html" aria-current="page" class="font-label text-label-lg uppercase text-on-surface py-gutter-xs border-b border-outline">Portfolio</a>
+          <a href="../about/About.html" class="font-label text-label-lg uppercase text-on-surface-variant py-gutter-xs border-b border-outline">O nama</a>
+          <a href="../homepage/Homepage.html#pricing" class="font-label text-label-lg uppercase text-on-surface-variant py-gutter-xs border-b border-outline">Cenovnik</a>
+          <a href="../homepage/Homepage.html#contact" class="font-label text-label-lg uppercase text-on-surface-variant py-gutter-xs">Kontakt</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Exhibition Header -->
+      <section class="max-w-[1360px] mx-auto px-gutter-lg md:px-page-margin pt-gutter-2xl pb-gutter-xl">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-end">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+            <p data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">
+              Arhiva i izložbe — 2016–2026
+            </p>
+            <h1 data-design-text-token="display-xl" class="font-headline text-display-xl-mobile md:text-display-xl text-on-surface">
+              Portfolio
+            </h1>
+          </div>
+          <div class="lg:col-span-5">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-prose text-pretty">
+              Šest fotografskih disciplina spojenih prirodnim svetlom i smirenom kompozicijom. Odaberite fotografiju za pregled preko celog ekrana ili filtrirajte po kategoriji.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Category Filter Tabs -->
+      <section class="max-w-[1360px] mx-auto px-gutter-lg md:px-page-margin pb-gutter-2xl">
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+          <div role="tablist" aria-label="Kategorije fotografije" class="flex flex-wrap items-center gap-x-gutter-xl gap-y-gutter-md border-b border-outline">
+            <button role="tab" aria-selected="true" data-filter="all" class="filter-tab pb-gutter-md border-b-2 border-primary text-on-surface uppercase tracking-widest transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Svi radovi</span>
+            </button>
+            <button role="tab" aria-selected="false" data-filter="portraits" class="filter-tab pb-gutter-md border-b-2 border-transparent text-on-surface-variant hover:text-on-surface uppercase tracking-widest transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Ljudi i portreti</span>
+            </button>
+            <button role="tab" aria-selected="false" data-filter="weddings" class="filter-tab pb-gutter-md border-b-2 border-transparent text-on-surface-variant hover:text-on-surface uppercase tracking-widest transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Venčanja</span>
+            </button>
+            <button role="tab" aria-selected="false" data-filter="events" class="filter-tab pb-gutter-md border-b-2 border-transparent text-on-surface-variant hover:text-on-surface uppercase tracking-widest transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Događaji i proslave</span>
+            </button>
+            <button role="tab" aria-selected="false" data-filter="landscapes" class="filter-tab pb-gutter-md border-b-2 border-transparent text-on-surface-variant hover:text-on-surface uppercase tracking-widest transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Priroda i pejzaži</span>
+            </button>
+            <button role="tab" aria-selected="false" data-filter="commercial" class="filter-tab pb-gutter-md border-b-2 border-transparent text-on-surface-variant hover:text-on-surface uppercase tracking-widest transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Komercijala i proizvodi</span>
+            </button>
+            <button role="tab" aria-selected="false" data-filter="architecture" class="filter-tab pb-gutter-md border-b-2 border-transparent text-on-surface-variant hover:text-on-surface uppercase tracking-widest transition-colors duration-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Arhitektura i prostori</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Asymmetrical Exhibition Masonry Grid -->
+      <section class="max-w-[1360px] mx-auto px-gutter-lg md:px-page-margin pb-section">
+        <div id="gallery-grid" class="grid grid-cols-1 md:grid-cols-12 gap-x-gutter-xl gap-y-gutter-2xl items-start">
+
+          <!-- Plate 01: Weddings (Tall) -->
+          <article data-category="weddings" class="gallery-item md:col-span-6">
+            <button type="button" data-lightbox-index="0" class="lightbox-trigger group w-full text-left flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+              <div class="w-full overflow-hidden border border-outline bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZfySDtrrLWMg7_m2jrIQHfxer-u8_J4Ioj55h6xTyWwdhf2M5d8Xp1GQ2ySNFUrYcuCpRn0kPK45sJtumH0zWJD7yhL7KW3-rHE-cQmAGSoBvbmVBOA8fDa8QwuS3WlOzWjT9gi0uSpSt0_TFCzuIMtTyKW7tam8MhwuANS34gKATrC9Pt0-Z5cerFdva0DpP2sUKGdjymsWH1Q_xhmf_FL68_Q7Fvi2cAEuXdkVTO-pllmtO" alt="Par u šetnji ispod osunčanog kamenog luka" class="w-full aspect-[3/4] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.02]">
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-md">
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Vila Aurelija — Val d&#39;Orča</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Venčanja</span>
+              </div>
+            </button>
+            <a href="../individual-gallery/IndividualGallery.html" class="inline-block mt-gutter-xs font-label text-label-sm uppercase text-on-surface-variant border-b border-outline hover:text-on-surface hover:border-primary transition-colors duration-state-change">
+              Otvori celu kolekciju
+            </a>
+          </article>
+
+          <!-- Plate 02: People & Portraits (Offset) -->
+          <article data-category="portraits" class="gallery-item md:col-span-5 md:col-start-8 md:mt-gutter-2xl">
+            <button type="button" data-lightbox-index="1" class="lightbox-trigger group w-full text-left flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+              <div class="w-full overflow-hidden border border-outline bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC_5-c-pmKNOjZgfhdMRRlQyRvjBbppwdunqk0U5xy4oJkCv5kvrEr5yucvMWzEF0uJIBohNpyO_YHG5m15SmyvBb30GuxsAwIJ2nLnSJzosPvgZ6HSVuP5xg2M7TzieVr8uK-pJJf-rOS1b2g1a01ZaWJgEmp0k7_oKCLGpn2xv9alahVCsLKX6YM2kPuuxJkRDFAIJIEpKjd8-Tvo-7GZRUR9TBrmDeen9bxvzv9uzSOHKPsu7Q" alt="Editorijalni portret Klare pored osunčanog prozora" class="w-full aspect-[3/4] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.02]">
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-md">
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Klara na jutarnjem svetlu</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Ljudi i portreti</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Plate 03: Nature & Landscapes (Wide) -->
+          <article data-category="landscapes" class="gallery-item md:col-span-8">
+            <button type="button" data-lightbox-index="2" class="lightbox-trigger group w-full text-left flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+              <div class="w-full overflow-hidden border border-outline bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrALwm4wy430wzh2lkXJ5liUd9yRropy9LZIHFiZck9Xisu3eQq4KnpD-rzXDczyhvbz_8sLsnau8S1zKZP7EM-v4LYs3MPy_MA7WhuoH0_6Q-48DPOKxsH59JIRWiRzASQ2pksb7SUe-VvI16iH58otdkMC5HjT3SvLTtHsydZyaMYJBXJc4cFW0kd2KXk3NeyvFvCZ2WNUkHAebaMqAl-n81eDsRPOBI5lr-kKMejmBgwc7M0Tz8Y" alt="Maglovite litice i mirno more u zoru" class="w-full aspect-[16/9] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.02]">
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-md">
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Magla nad obalom</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Priroda i pejzaži</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Plate 04: Commercial & Products -->
+          <article data-category="commercial" class="gallery-item md:col-span-4">
+            <button type="button" data-lightbox-index="3" class="lightbox-trigger group w-full text-left flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+              <div class="w-full overflow-hidden border border-outline bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCAsHjyI2roxQws6JLk-4bnlaAacfNepElBOhDb8IaSoBIaQEixiY4B4-scJ8lg7FDueehj0piHery_3dO-4QbpvkNXejjFO59I9upKp25woMC2AnAn3MWvlq93lLF64jRp8DU61ueS3xmdtAxPAURKrk2RLLAMt7q0y5g7S5RsTSlDxjcjX_1Gz4nRcCH2z615Cv4zSKfI8BTgOMXyO4JOYC1eqi8nx-4NRRPrnWUGYJSts-0ITHxU" alt="Ručno rađena keramika i ćilibarno staklo na travertinu" class="w-full aspect-[3/4] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.02]">
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-md">
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Travertin i glina</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Komercijala i proizvodi</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Plate 05: Architecture & Places -->
+          <article data-category="architecture" class="gallery-item md:col-span-5">
+            <button type="button" data-lightbox-index="4" class="lightbox-trigger group w-full text-left flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+              <div class="w-full overflow-hidden border border-outline bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC3aM0V-ccWN7f7LPr6qcaUTNZaMSZwjsBnea7Gbeao-gdJqmVzLbIc3CR2QYvLZYqQ1S4gIldHYE1SSb4fjhc5nX75ser7fyI0OD_IvuNNol7cAqAPYUEl_4t4bWqYVu66o4Gj1CnhVBtorT067m-W34RPkbsONK1NyGjBOTpWRlyZGhdhDjnWusPtPyuMvpwyxTPHji3MOYDN7-D6NjRwonwvO779VWjBbfb4Rq_I3NacBoMd5cajY2E" alt="Minimalistički galerijski prostor sa svodovima i popodnevnim svetlom" class="w-full aspect-[3/4] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.02]">
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-md">
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Fondacija Solis</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Arhitektura i prostori</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Plate 06: Events & Celebrations (Landscape) -->
+          <article data-category="events" class="gallery-item md:col-span-7 md:mt-gutter-xl">
+            <button type="button" data-lightbox-index="5" class="lightbox-trigger group w-full text-left flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+              <div class="w-full overflow-hidden border border-outline bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCi76VvHAan0TNJ6q3Rg1chwHAqhS5Wwa_J3gwhyTsG4I6Km60ZasmXRnvZZb___qFbIjt-YfBKtb6sr9q3bgd1I2518gkoQqOz03L-0iOoaLs9zUejNJA3a_6o8w4tCarKxjQNNXGRVPe6dFpuWjsDfX0tIankMq5UhGuOF6typKHTdOecKj6iDm87qr_UCmJk6iLLjA-erA2YlezAP-OxicQE5rqixJQvXM0Z4tnZyXcU" alt="Večera uz sveće u dvorištu u sumrak" class="w-full aspect-[3/2] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.02]">
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-md">
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Letnja večera u dvorištu</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Događaji i proslave</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Plate 07: Weddings Detail -->
+          <article data-category="weddings" class="gallery-item md:col-span-6">
+            <button type="button" data-lightbox-index="6" class="lightbox-trigger group w-full text-left flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+              <div class="w-full overflow-hidden border border-outline bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDszlstFf17eoYlHhTzLrWgraJ5A3sbdOLAA9pZPePCEDb2hJJDkDKxW_hV1qWXUOhKK2TkcZI4caZWZ2GaZzhazsV8rahvxLaMVLoJGECWo_MNJ3LjJsrBXO1Doey3HOmgwH3E6b-viLXriqsVCNQggpeEkwZbbTn_7-CNT5EFszyuFh3AEihEvq9_9pVcURDKF9Nef2y1Wxq1MXE2Xl2QROZpKoZ5QDtaMTxM3rfBcEGwzM7hIm2ZcpDokgpk" alt="Maslinove grančice, ručno pisani zaveti i film rolne na kamenom stolu" class="w-full aspect-[3/2] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.02]">
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-md">
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Tišina Sijene</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Venčanja</span>
+              </div>
+            </button>
+          </article>
+
+          <!-- Plate 08: Architecture Terrace -->
+          <article data-category="architecture" class="gallery-item md:col-span-6">
+            <button type="button" data-lightbox-index="7" class="lightbox-trigger group w-full text-left flex flex-col gap-gutter-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary">
+              <div class="w-full overflow-hidden border border-outline bg-surface-container">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA5UqjYIy44kJebizTUVVM-sn-zwyAUD5K7al-UV9RkNgddSnulqTEBw1-G7Lp3FCrDWJw4y8uXBoRpqtfPyL6ZLltNvYMseTcIfi_FrNIRWnMR2f71nshSayl7paoX5J6n3b_Xh7D2ThaeFDRHza3afzwGbrfog07OMisBZZsZHzaIBPFbwZ8FonBD7GntTI50CKzLJOu8qwkwF0PdWsmaemWmWqKL4Yxv2f90_XHiPbdX5dtldG51PNCz" alt="Mediteranska kamena terasa sa lanenim zavesama na jutarnjem svetlu" class="w-full aspect-[3/2] object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-[1.02]">
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-md">
+                <h2 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface">Terasa palate, Noto</h2>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-on-surface-variant">Arhitektura i prostori</span>
+              </div>
+            </button>
+          </article>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-secondary-background border-t border-outline">
+      <div class="max-w-[1360px] mx-auto px-gutter-lg md:px-page-margin py-gutter-2xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-2xl border-b border-outline">
+          <div class="md:col-span-5 flex flex-col gap-gutter-sm">
+            <p class="font-headline text-headline-md uppercase tracking-wider text-on-surface">Foto Filistra</p>
+            <p class="font-body text-body-sm text-on-surface-variant max-w-sm">
+              Nezavisni studio za umetničku i editorijalnu fotografiju iz Titela. Dostupni za snimanja širom Srbije i Evrope.
+            </p>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <p class="font-label text-label-sm uppercase text-on-surface-variant">Navigacija</p>
+            <a href="../homepage/Homepage.html" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">Početna</a>
+            <a href="../portfolio/Portfolio.html" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">Portfolio</a>
+            <a href="../about/About.html" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">O nama</a>
+            <a href="../homepage/Homepage.html#pricing" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">Cenovnik</a>
+            <a href="../homepage/Homepage.html#contact" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">Kontakt</a>
+          </div>
+
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <p class="font-label text-label-sm uppercase text-on-surface-variant">Kontakt studija</p>
+            <p class="font-body text-body-sm text-on-surface">zdravo@fotofilistra.rs</p>
+            <p class="font-body text-body-sm text-on-surface tabular-nums">+381 21 555 0148</p>
+            <p class="font-body text-body-sm text-on-surface-variant">Glavna 18, 21240 Titel, Srbija</p>
+          </div>
+
+          <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+            <p class="font-label text-label-sm uppercase text-on-surface-variant">Pratite nas</p>
+            <a href="#instagram" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">Instagram</a>
+            <a href="#behance" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">Behance</a>
+            <a href="#journal" class="font-body text-body-sm text-on-surface hover:text-on-surface-variant">Dnevnik</a>
+          </div>
+        </div>
+
+        <div class="pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+          <p class="font-body text-body-sm text-on-surface-variant">© 2026 Foto Filistra. Sva prava zadržana.</p>
+          <p class="font-label text-label-sm uppercase text-on-surface-variant">Umetnička i editorijalna fotografija</p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Full-Screen Image Lightbox -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Pregled fotografije" class="hidden fixed inset-0 z-50 bg-scrim/95 flex flex-col justify-between p-gutter-lg md:p-gutter-2xl">
+    <div class="flex items-center justify-between">
+      <p id="lightbox-counter" class="font-label text-label-sm uppercase text-on-primary tabular-nums">01 / 08</p>
+      <button id="lightbox-close" type="button" aria-label="Zatvori pregled" class="inline-flex items-center justify-center w-11 h-11 text-on-primary border border-on-primary/30 hover:bg-on-primary/10 transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-body-lg">close</span>
+      </button>
+    </div>
+
+    <div class="flex-1 flex items-center justify-between gap-gutter-lg my-gutter-lg min-h-0">
+      <button id="lightbox-prev" type="button" aria-label="Prethodna fotografija" class="inline-flex items-center justify-center w-11 h-11 text-on-primary border border-on-primary/30 hover:bg-on-primary/10 transition-colors duration-state-change shrink-0">
+        <span class="material-symbols-outlined text-body-lg">arrow_back</span>
+      </button>
+
+      <div class="flex-1 flex flex-col items-center justify-center max-h-full overflow-hidden">
+        <img id="lightbox-img" src alt class="max-h-[737px] max-w-full object-contain border border-on-primary/20" data-stitch-vh="max-h-[737px]===max-h-[72vh]">
+      </div>
+
+      <button id="lightbox-next" type="button" aria-label="Sledeća fotografija" class="inline-flex items-center justify-center w-11 h-11 text-on-primary border border-on-primary/30 hover:bg-on-primary/10 transition-colors duration-state-change shrink-0">
+        <span class="material-symbols-outlined text-body-lg">arrow_forward</span>
+      </button>
+    </div>
+
+    <div class="flex flex-col sm:flex-row items-center justify-between gap-gutter-sm border-t border-on-primary/20 pt-gutter-md">
+      <h3 id="lightbox-title" class="font-headline text-headline-md text-on-primary"></h3>
+      <p id="lightbox-category" class="font-label text-label-sm uppercase text-accent"></p>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="9959085bc8bf2ad3===../../images/cat_weddings.jpg|||083170b797887b0c===../../images/cat_portraits.jpg|||63116d9b4dfc5c3f===../../images/cat_landscapes.jpg|||fd84618a8fa96ed2===../../images/cat_commercial.jpg|||496439987de67e84===../../images/cat_architecture.jpg|||b8cc524cc43aa600===../../images/cat_events.jpg|||2cbfd0b1120c48ac===../../images/gallery_villa_detail.jpg|||d6be2b222cd42def===../../images/hero_studio_light.jpg">
+    const menuBtn = document.getElementById('mobile-menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        menuBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+    }
+
+    // Category filtering
+    const filterTabs = document.querySelectorAll('.filter-tab');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+
+    filterTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const filter = tab.getAttribute('data-filter');
+        filterTabs.forEach((t) => {
+          const active = t === tab;
+          t.setAttribute('aria-selected', String(active));
+          t.classList.toggle('border-primary', active);
+          t.classList.toggle('text-on-surface', active);
+          t.classList.toggle('border-transparent', !active);
+          t.classList.toggle('text-on-surface-variant', !active);
+        });
+
+        galleryItems.forEach((item) => {
+          const cat = item.getAttribute('data-category');
+          if (filter === 'all' || cat === filter) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Lightbox logic
+    const plates = [
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrAZfySDtrrLWMg7_m2jrIQHfxer-u8_J4Ioj55h6xTyWwdhf2M5d8Xp1GQ2ySNFUrYcuCpRn0kPK45sJtumH0zWJD7yhL7KW3-rHE-cQmAGSoBvbmVBOA8fDa8QwuS3WlOzWjT9gi0uSpSt0_TFCzuIMtTyKW7tam8MhwuANS34gKATrC9Pt0-Z5cerFdva0DpP2sUKGdjymsWH1Q_xhmf_FL68_Q7Fvi2cAEuXdkVTO-pllmtO', title: "Vila Aurelija — Val d'Orča", category: 'Venčanja' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrC_5-c-pmKNOjZgfhdMRRlQyRvjBbppwdunqk0U5xy4oJkCv5kvrEr5yucvMWzEF0uJIBohNpyO_YHG5m15SmyvBb30GuxsAwIJ2nLnSJzosPvgZ6HSVuP5xg2M7TzieVr8uK-pJJf-rOS1b2g1a01ZaWJgEmp0k7_oKCLGpn2xv9alahVCsLKX6YM2kPuuxJkRDFAIJIEpKjd8-Tvo-7GZRUR9TBrmDeen9bxvzv9uzSOHKPsu7Q', title: 'Klara na jutarnjem svetlu', category: 'Ljudi i portreti' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrALwm4wy430wzh2lkXJ5liUd9yRropy9LZIHFiZck9Xisu3eQq4KnpD-rzXDczyhvbz_8sLsnau8S1zKZP7EM-v4LYs3MPy_MA7WhuoH0_6Q-48DPOKxsH59JIRWiRzASQ2pksb7SUe-VvI16iH58otdkMC5HjT3SvLTtHsydZyaMYJBXJc4cFW0kd2KXk3NeyvFvCZ2WNUkHAebaMqAl-n81eDsRPOBI5lr-kKMejmBgwc7M0Tz8Y', title: 'Magla nad obalom', category: 'Priroda i pejzaži' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrCAsHjyI2roxQws6JLk-4bnlaAacfNepElBOhDb8IaSoBIaQEixiY4B4-scJ8lg7FDueehj0piHery_3dO-4QbpvkNXejjFO59I9upKp25woMC2AnAn3MWvlq93lLF64jRp8DU61ueS3xmdtAxPAURKrk2RLLAMt7q0y5g7S5RsTSlDxjcjX_1Gz4nRcCH2z615Cv4zSKfI8BTgOMXyO4JOYC1eqi8nx-4NRRPrnWUGYJSts-0ITHxU', title: 'Travertin i glina', category: 'Komercijala i proizvodi' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrC3aM0V-ccWN7f7LPr6qcaUTNZaMSZwjsBnea7Gbeao-gdJqmVzLbIc3CR2QYvLZYqQ1S4gIldHYE1SSb4fjhc5nX75ser7fyI0OD_IvuNNol7cAqAPYUEl_4t4bWqYVu66o4Gj1CnhVBtorT067m-W34RPkbsONK1NyGjBOTpWRlyZGhdhDjnWusPtPyuMvpwyxTPHji3MOYDN7-D6NjRwonwvO779VWjBbfb4Rq_I3NacBoMd5cajY2E', title: 'Fondacija Solis', category: 'Arhitektura i prostori' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrCi76VvHAan0TNJ6q3Rg1chwHAqhS5Wwa_J3gwhyTsG4I6Km60ZasmXRnvZZb___qFbIjt-YfBKtb6sr9q3bgd1I2518gkoQqOz03L-0iOoaLs9zUejNJA3a_6o8w4tCarKxjQNNXGRVPe6dFpuWjsDfX0tIankMq5UhGuOF6typKHTdOecKj6iDm87qr_UCmJk6iLLjA-erA2YlezAP-OxicQE5rqixJQvXM0Z4tnZyXcU', title: 'Letnja večera u dvorištu', category: 'Događaji i proslave' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrDszlstFf17eoYlHhTzLrWgraJ5A3sbdOLAA9pZPePCEDb2hJJDkDKxW_hV1qWXUOhKK2TkcZI4caZWZ2GaZzhazsV8rahvxLaMVLoJGECWo_MNJ3LjJsrBXO1Doey3HOmgwH3E6b-viLXriqsVCNQggpeEkwZbbTn_7-CNT5EFszyuFh3AEihEvq9_9pVcURDKF9Nef2y1Wxq1MXE2Xl2QROZpKoZ5QDtaMTxM3rfBcEGwzM7hIm2ZcpDokgpk', title: 'Tišina Sijene', category: 'Venčanja' },
+      { src: 'https://lh3.googleusercontent.com/aida/ALJJyrA5UqjYIy44kJebizTUVVM-sn-zwyAUD5K7al-UV9RkNgddSnulqTEBw1-G7Lp3FCrDWJw4y8uXBoRpqtfPyL6ZLltNvYMseTcIfi_FrNIRWnMR2f71nshSayl7paoX5J6n3b_Xh7D2ThaeFDRHza3afzwGbrfog07OMisBZZsZHzaIBPFbwZ8FonBD7GntTI50CKzLJOu8qwkwF0PdWsmaemWmWqKL4Yxv2f90_XHiPbdX5dtldG51PNCz', title: 'Terasa palate, Noto', category: 'Arhitektura i prostori' },
+    ];
+
+    let currentIndex = 0;
+    const lightbox = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lightbox-img');
+    const lbTitle = document.getElementById('lightbox-title');
+    const lbCategory = document.getElementById('lightbox-category');
+    const lbCounter = document.getElementById('lightbox-counter');
+
+    function showPlate(idx) {
+      currentIndex = (idx + plates.length) % plates.length;
+      const plate = plates[currentIndex];
+      lbImg.src = plate.src;
+      lbImg.alt = plate.title;
+      lbTitle.textContent = plate.title;
+      lbCategory.textContent = plate.category;
+      lbCounter.textContent = `${String(currentIndex + 1).padStart(2, '0')} / ${String(plates.length).padStart(2, '0')}`;
+    }
+
+    document.querySelectorAll('.lightbox-trigger').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        showPlate(Number(btn.getAttribute('data-lightbox-index')));
+        lightbox.classList.remove('hidden');
+      });
+    });
+
+    document.getElementById('lightbox-close').addEventListener('click', () => lightbox.classList.add('hidden'));
+    document.getElementById('lightbox-prev').addEventListener('click', () => showPlate(currentIndex - 1));
+    document.getElementById('lightbox-next').addEventListener('click', () => showPlate(currentIndex + 1));
+
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.classList.contains('hidden')) return;
+      if (e.key === 'Escape') lightbox.classList.add('hidden');
+      if (e.key === 'ArrowLeft') showPlate(currentIndex - 1);
+      if (e.key === 'ArrowRight') showPlate(currentIndex + 1);
+    });
+  </script>
+
+
+</body></html>
